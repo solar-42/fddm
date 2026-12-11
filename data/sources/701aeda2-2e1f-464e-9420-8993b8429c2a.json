@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "701aeda2-2e1f-464e-9420-8993b8429c2a",
+  "kind": "source",
+  "revision": 1,
+  "updatedAt": "2026-12-11T15:39:20.276Z",
+  "sources": [],
+  "data": {
+    "title": "这是测试",
+    "sourceType": "platform",
+    "url": "https://www.pku.edu.cn/",
+    "retrievedAt": "2026-12-11T15:39:20.276Z",
+    "contentAsOf": null,
+    "licenseNotice": null,
+    "artifactSha256": null
+  }
+}
