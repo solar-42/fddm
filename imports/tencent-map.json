@@ -106527,6 +106527,75 @@
           }
         ]
       }
+    },
+    "2026-12-06|北京|电影首映礼": {
+      "id": "5a892f0f-946f-547e-830e-1638ee5fd549",
+      "identity": {
+        "date": "2026-12-06",
+        "location": "北京",
+        "title": "电影首映礼"
+      },
+      "lastSource": {
+        "data": {
+          "title": "电影首映礼",
+          "artistIds": [
+            "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+          ],
+          "performanceType": "commercial_gala",
+          "originalType": "电影首映礼",
+          "status": "unknown",
+          "time": {
+            "date": "2026-12-06",
+            "startsAt": null,
+            "timeZone": null
+          },
+          "location": {
+            "mode": "physical",
+            "countryCode": null,
+            "region": "北京",
+            "city": "北京",
+            "venue": null,
+            "address": "北京",
+            "coordinates": null,
+            "mapUrl": null
+          },
+          "setlistStatus": "partial",
+          "setlist": [
+            {
+              "id": "ceed33a9-88bf-5351-ac92-59208ebef815",
+              "position": 1,
+              "section": "main",
+              "performerIds": [
+                "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+              ],
+              "parts": [
+                {
+                  "songId": null,
+                  "title": "很长很长的夏天",
+                  "recordingId": null
+                }
+              ],
+              "note": null
+            }
+          ],
+          "links": [
+            {
+              "label": "来源链接",
+              "url": "https://www.xiaohongshu.com/explore/6b1549b7000000002903efd1",
+              "kind": "other"
+            }
+          ]
+        },
+        "sources": [
+          {
+            "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+            "locator": "sheet=000001; key=2026-12-06|北京|电影首映礼",
+            "fields": [
+              "/data"
+            ]
+          }
+        ]
+      }
     }
   },
   "sourceUrl": "https://docs.qq.com/sheet/DQ3JmbHROUWVvSUVo"
