@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "b991bd63-0ddb-56be-b0fd-c9c7817c2767",
   "kind": "event",
-  "revision": 6,
-  "updatedAt": "2026-11-30T15:02:45.053Z",
+  "revision": 7,
+  "updatedAt": "2026-12-21T12:51:00.409Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -25,7 +25,7 @@
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
-    "performanceType": "commercial_gala",
+    "performanceType": "concert",
     "originalType": "致美音乐会",
     "status": "unknown",
     "time": {
