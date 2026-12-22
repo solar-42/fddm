@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ef87baa3-89dc-4232-89fa-65e687c84fb7",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-12-22T04:18:32.000Z",
+  "sources": [
+    {
+      "sourceId": "59787918-d56c-4325-9f14-a71f9e1069f0",
+      "locator": "官方全阵容官宣：2026-12-31 DAY1 含房东的猫，地点为昆明市官渡区会展北路滇池国际会展中心一号地块；出场时间 20:45–21:25 见维护者提供的演出时间表海报",
+      "fields": [
+        "/data/title",
+        "/data/time/date",
+        "/data/location/city",
+        "/data/location/venue"
+      ]
+    }
+  ],
+  "data": {
+    "title": "2026昆明恐龙嗨跨年音乐节",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "festival",
+    "originalType": "音乐节",
+    "status": "scheduled",
+    "time": {
+      "date": "2026-12-31",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "云南",
+      "city": "昆明",
+      "venue": "滇池国际会展中心一号地块",
+      "address": null,
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "unknown",
+    "setlist": [],
+    "links": []
+  }
+}
