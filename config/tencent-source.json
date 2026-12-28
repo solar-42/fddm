@@ -787,5 +787,27 @@
       "original": "【西递音乐节，房东的猫-哔哩哔哩】 https://b23.tv/nD9VBF8",
       "replacement": "https://b23.tv/nD9VBF8"
     }
+  ],
+  "excludedYoukuVideos": [
+    {
+      "eventId": "0ccf2c9b-42fb-5f31-8d54-4b637e8816b5",
+      "path": "/v_show/id_XMjgxODM2Nzk3Mg==.html"
+    },
+    {
+      "eventId": "29c37f1c-1dbd-57d9-9f6f-4857a04c967e",
+      "path": "/v_show/id_XMzkyMjkyMjk5Ng==.html"
+    },
+    {
+      "eventId": "3527bee4-9547-546a-bd17-eb9c977235be",
+      "path": "/v_show/id_XMzAwMjc3MTIwOA==.html"
+    },
+    {
+      "eventId": "5a92d77b-2de9-5504-8933-88e2b89bec31",
+      "path": "/v_show/id_XNjM1MzQwNDI4.html"
+    },
+    {
+      "eventId": "94062193-12dc-529c-9e01-a20044808ab0",
+      "path": "/v_show/id_XNDI0ODM5MDIwMA==.html"
+    }
   ]
 }

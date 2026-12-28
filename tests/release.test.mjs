@@ -64,3 +64,12 @@ test('a different manifest with the same version cannot substitute for the curre
  assert.deepEqual(readFileSync(join(out,'latest.json')),latest);
  assert.equal(existsSync(join(out,'releases/3')),false);
 });
+test('new releases reject sharing identifiers without printing the link or its value',t=>{
+ const out=mkdtempSync(join(tmpdir(),'fddm-release-'));t.after(()=>rmSync(out,{recursive:true,force:true}));
+ const r=event();r.data.links=[{kind:'other',label:'题名',url:'https://www.bilibili.com/video/BV1234567890?%62uvid=example-value'}];
+ assert.throws(()=>buildRelease({records:[source(),artist(),r],out,version:1,publishedAt:now,sourceCommit:'a'.repeat(40)}),error=>{
+  assert.match(error.message,/sharing parameters/i);assert.ok(error.message.includes(r.id));
+  assert.doesNotMatch(error.message,/example-value|https:/);return true;
+ });
+ assert.equal(existsSync(join(out,'latest.json')),false);
+});

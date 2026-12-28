@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
+import {cleanPublicLink} from './public-links.mjs';
 import {createHash} from 'node:crypto';
 import {jcs,recordHash,validateRecords} from './catalog.mjs';
 const equal=(a,b)=>jcs(a??null)===jcs(b??null);
@@ -15,18 +16,16 @@ function merge(base,local,remote,path,conflicts,id) {
   }
   conflicts.push({id,path,base,local,remote});return local;
 }
-function links(values,warnings,key,repairs=[]) {
+function links(values,warnings,key,id,{linkRepairs=[],excludedYoukuVideos=[]}) {
   const safe=[];
   for(const value of [...new Set(values)]) {
     try {
-      const repair=repairs.find(r=>r.key===key && r.original===value);
-      const u=new URL(repair?.replacement??value);
-      if(u.hostname==='www.xiaohongshu.com' && /^\/explore\/[0-9a-f]{24}$/.test(u.pathname)) {
-        u.searchParams.delete('xsec_token');u.searchParams.delete('xsec_source');
-      }
+      const repair=linkRepairs.find(r=>r.key===key && r.original===value);
+      const u=new URL(cleanPublicLink(new URL(repair?.replacement??value).href));
       if(u.protocol!=='https:' || u.username || u.password || [...u.searchParams.keys()].some(k=>/^(token|access_token|xsec_token|signature|auth|secret|password)$/i.test(k)))throw new Error();
+      if(u.origin==='https://v.youku.com' && excludedYoukuVideos.some(v=>v.eventId===id && v.path===u.pathname))continue;
       if(!safe.some(link=>link.url===u.href))safe.push({label:'来源链接',url:u.href,kind:'other'});
-    }catch{warnings.push({key,reason:'省略非 HTTPS、无效或含凭据参数的来源链接'});}
+    }catch{warnings.push({key,reason:'省略非 HTTPS、无效、拼接不明确或含凭据参数的来源链接'});}
   }
   return safe;
 }
@@ -74,9 +73,9 @@ export function planImport(rows,{config,now,current=[],mapping={version:1,entrie
       const count=(counts.get(song.title)??0)+1;counts.set(song.title,count);
       return {id:stableId(`${id}|setlist|${song.title}|${count}`),position:i+1,section:'main',performerIds:[config.artistId],parts:[{songId:null,title:song.title,recordingId:null}],note:null};
     });
-    const record=envelope(id,'event',{title:row.title,artistIds:[config.artistId],performanceType:type??'commercial_gala',originalType:row.title,status:'unknown',time:{date:row.date,startsAt:null,timeZone:null},location,setlistStatus:setlist.length?'partial':'unknown',setlist,links:links([...row.links,...row.songs.flatMap(s=>s.links)],warnings,key,config.linkRepairs)},[{...ref,locator:`sheet=${config.sheetId}; key=${key}`}]);
+    const record=envelope(id,'event',{title:row.title,artistIds:[config.artistId],performanceType:type??'commercial_gala',originalType:row.title,status:'unknown',time:{date:row.date,startsAt:null,timeZone:null},location,setlistStatus:setlist.length?'partial':'unknown',setlist,links:links([...row.links,...row.songs.flatMap(s=>s.links)],warnings,key,id,config)},[{...ref,locator:`sheet=${config.sheetId}; key=${key}`}]);
     upsert(record,old?.lastSource);
-    next.entries[key]={id,identity:{date:row.date,location:row.location,title:row.title},lastSource:{data:record.data,sources:record.sources}};
+    next.entries[key]={id,identity:{date:row.date,location:row.location,title:row.title},lastSource:structuredClone({data:record.data,sources:record.sources})};
   }
   for(const [key,entry] of Object.entries(mapping.entries))if(!seen.has(key))missing.push({key,id:entry.id,action:'retain'});
   const records=[...result.values()];validateRecords(records,{previousRecords:current});

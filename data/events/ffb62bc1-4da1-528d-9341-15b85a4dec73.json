@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "ffb62bc1-4da1-528d-9341-15b85a4dec73",
   "kind": "event",
-  "revision": 2,
-  "updatedAt": "2026-11-30T14:18:01.022Z",
+  "revision": 3,
+  "updatedAt": "2026-12-28T13:00:12.504Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -242,7 +242,7 @@
     "links": [
       {
         "label": "来源链接",
-        "url": "https://www.youku.com/profile/index/?spm=a2hcb.profile.app.5~5!2~5~5!3~5!2~5~DL!5~DD~H4~A&uid=UNDY3NzcwNzY4",
+        "url": "https://www.youku.com/profile/index/?uid=UNDY3NzcwNzY4",
         "kind": "other"
       }
     ]

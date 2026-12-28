@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
+import {checkPublicLinks} from './public-links.mjs';
 import {mkdtempSync,mkdirSync,rmSync} from 'node:fs';
 import {resolve,join} from 'node:path';
 import {createHash} from 'node:crypto';
@@ -9,6 +10,7 @@ import {stateHash,validateRecords} from './catalog.mjs';
 
 export async function buildPublicRelease(options) {
  validateRecords(options.records);
+ checkPublicLinks(options.records);
  const root=resolve(options.out);mkdirSync(root,{recursive:true});
  const temporary=mkdtempSync(join(root,'.distribution-'));
  try {

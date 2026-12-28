@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "2a8e24e7-107b-532c-b4ed-e3c577226fee",
   "kind": "event",
-  "revision": 4,
-  "updatedAt": "2026-11-30T15:02:45.053Z",
+  "revision": 5,
+  "updatedAt": "2026-12-28T13:00:12.504Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -97,7 +97,7 @@
     "links": [
       {
         "label": "【房东的猫】2020.10.31 武汉琴台音乐节 全程",
-        "url": "https://www.bilibili.com/video/BV1Cy4y1z7d9/?p=4&spm_id_from=pageDriver&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "url": "https://www.bilibili.com/video/BV1Cy4y1z7d9/?p=4",
         "kind": "other"
       }
     ]

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "5dc7e457-26a2-5e6d-a9f5-f3bc4221e0fc",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-12-28T13:00:12.504Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -90,7 +90,7 @@
     "links": [
       {
         "label": "来源链接",
-        "url": "https://www.xiaohongshu.com/explore/650b011e0000000016032026?app_platform=android&app_version=8.6.0&author_share=2&ignoreEngage=true&share_from_user_hidden=true&type=video&xhsshare=WeixinSession&appuid=5d4000ab000000001102a1c1&apptime=1695223012",
+        "url": "https://www.xiaohongshu.com/explore/650b011e0000000016032026",
         "kind": "other"
       }
     ]

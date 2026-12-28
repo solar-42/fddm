@@ -79,3 +79,42 @@ test('the reviewed Huangshan link is restored from both workbook and online text
   assert.equal(result.warnings.length,0);
  }
 });
+test('repairs precede share cleanup, deduplication and source mapping; local labels survive reimport',()=>{
+ const base='https://www.bilibili.com/video/BV1234567890?p=2#part';
+ const repair={...config,linkRepairs:[{key:row.key,original:'bad',replacement:base.replace('#','&mid=demo#')}]};
+ const input={...row,links:['bad'],songs:[{title:'测试歌',links:[base.replace('#','&buvid=demo#')]}]};
+ const first=planImport([input],{config:repair,now});
+ const local=first.records.find(r=>r.kind==='event');
+ assert.deepEqual(local.data.links.map(l=>l.url),[base]);
+ assert.deepEqual(first.mapping.entries[row.key].lastSource.data.links,local.data.links);
+ local.data.links[0].label='完整的本地视频标题';
+ const again=planImport([{...row,links:[base.replace('#','&vd_source=demo#')]}],{config,now,current:first.records,mapping:first.mapping});
+ assert.deepEqual(again.conflicts,[]);assert.deepEqual(again.changes,[]);
+ assert.equal(again.records.find(r=>r.kind==='event').data.links[0].label,'完整的本地视频标题');
+});
+test('only identical concatenated video links are repaired; ambiguous ones are reported',()=>{
+ const video='https://www.bilibili.com/video/BV1234567890';
+ const link=video+'?spm_id_from=demo&vd_source=sample&p=2';
+ const result=planImport([{...row,links:[link+link,link+video+'?p=3']}],{config,now});
+ const expected=[video+'?p=2'];
+ assert.deepEqual(result.records.find(r=>r.kind==='event').data.links.map(l=>l.url),expected);
+ assert.deepEqual(result.mapping.entries[row.key].lastSource.data.links.map(l=>l.url),expected);
+ assert.equal(result.warnings.length,1);assert.doesNotMatch(JSON.stringify(result.warnings),/https:|sample/);
+});
+test('reviewed Youku exclusions follow the event and video, not query fields or the entire platform',()=>{
+ const video='https://v.youku.com/v_show/id_demo.html';
+ const other='https://v.youku.com/v_show/id_other.html';
+ const bili='https://www.bilibili.com/video/BV1234567890?p=2';
+ const eventId=planImport([row],{config,now}).mapping.entries[row.key].id;
+ const settings={...config,excludedYoukuVideos:[{eventId,path:'/v_show/id_demo.html'}]};
+ const rows=[{...row,links:[video+'?playMode=demo',other,bili],songs:[{title:'测试歌',links:[video]}]},
+             {...row,key:'another',date:'2026-01-02',links:[video]}];
+ const first=planImport(rows,{config:settings,now});
+ assert.deepEqual(first.records.find(e=>e.id===eventId).data.links.map(l=>l.url),[other,bili]);
+ assert.deepEqual(first.mapping.entries[row.key].lastSource.data.links.map(l=>l.url),[other,bili]);
+ assert.deepEqual(first.mapping.entries.another.lastSource.data.links.map(l=>l.url),[video]);
+ rows[0].links[0]=video+'?x=changed#part';
+ const next=planImport(rows,{config:settings,now,current:first.records,mapping:first.mapping});
+ assert.deepEqual(next.warnings,[]);assert.deepEqual(next.conflicts,[]);assert.deepEqual(next.changes,[]);
+ assert.deepEqual(next.mapping,first.mapping);
+});

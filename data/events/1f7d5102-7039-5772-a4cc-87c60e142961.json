@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "1f7d5102-7039-5772-a4cc-87c60e142961",
   "kind": "event",
-  "revision": 5,
-  "updatedAt": "2026-11-30T15:02:45.053Z",
+  "revision": 6,
+  "updatedAt": "2026-12-28T13:00:12.504Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -357,7 +357,7 @@
       },
       {
         "label": "2019房东的猫“生活”演唱会重庆站《云城烟雨》《远方的飞鸟》等...",
-        "url": "https://www.bilibili.com/video/BV14J411R78V/?p=4&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "url": "https://www.bilibili.com/video/BV14J411R78V/?p=4",
         "kind": "other"
       }
     ]

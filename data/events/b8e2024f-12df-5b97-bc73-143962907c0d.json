@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "b8e2024f-12df-5b97-bc73-143962907c0d",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-12-28T13:00:12.504Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -218,7 +218,7 @@
     "links": [
       {
         "label": "来源链接",
-        "url": "https://www.youku.com/profile/index/?spm=a2h0c.8166622.PhoneSokuUgc_17.1&uid=UMzY2MjAyNjMyMA==",
+        "url": "https://www.youku.com/profile/index/?uid=UMzY2MjAyNjMyMA==",
         "kind": "other"
       }
     ]

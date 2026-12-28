@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "cbc6b765-1655-55c2-9bf1-c49019b866d8",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-12-28T13:00:12.504Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -90,7 +90,7 @@
     "links": [
       {
         "label": "来源链接",
-        "url": "https://www.xiaohongshu.com/explore/671140a7000000001b012c0d?app_platform=android&ignoreEngage=true&app_version=8.56.0&share_from_user_hidden=true&type=video&author_share=1&xhsshare=CopyLink&shareRedId=N0o2MDM1RUs2NzUyOTgwNjc0OTlFNkk6&apptime=1729231240&share_id=d66997d90eff4adfa408b8b90b8ec7b2",
+        "url": "https://www.xiaohongshu.com/explore/671140a7000000001b012c0d",
         "kind": "other"
       }
     ]

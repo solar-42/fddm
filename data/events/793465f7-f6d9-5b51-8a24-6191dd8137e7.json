@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "793465f7-f6d9-5b51-8a24-6191dd8137e7",
   "kind": "event",
-  "revision": 7,
-  "updatedAt": "2026-12-02T04:28:01.733Z",
+  "revision": 8,
+  "updatedAt": "2026-12-28T13:00:12.504Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -370,7 +370,7 @@
     "links": [
       {
         "label": "来源链接",
-        "url": "https://space.bilibili.com/392617258?spm_id_from=333.337.search-card.all.click",
+        "url": "https://space.bilibili.com/392617258",
         "kind": "other"
       },
       {

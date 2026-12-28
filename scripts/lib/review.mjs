@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
+import {checkPublicLinks} from './public-links.mjs';
 import {parseJson} from './json.mjs';
 import {readFileSync,writeFileSync,mkdirSync,renameSync,rmSync,existsSync,lstatSync,readdirSync,copyFileSync} from 'node:fs';
 import {resolve,join,dirname} from 'node:path';
@@ -24,6 +25,8 @@ export function applyReview({review,data,mapping,decision}) {
   const map=parseJson(mapBytes);
   if(map.version!==1 || !map.entries)throw new Error('Invalid mapping');
   for(const entry of Object.values(map.entries))if(!all.has(entry.id))throw new Error('Mapping references absent record');
+  checkPublicLinks(records);
+  checkPublicLinks(Object.values(map.entries));
   const target=resolve(data),mapPath=resolve(mapping),stamp=randomUUID();
   if(lstatSync(target).isSymbolicLink() || (existsSync(mapPath)&&lstatSync(mapPath).isSymbolicLink()))throw new Error('Symlink target is not allowed');
   const staged=`${target}.review-${stamp}`,backup=`${target}.backup-${stamp}`,mapTemp=`${mapPath}.${stamp}.tmp`;
