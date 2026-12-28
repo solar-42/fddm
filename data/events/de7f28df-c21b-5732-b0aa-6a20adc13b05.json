@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "de7f28df-c21b-5732-b0aa-6a20adc13b05",
   "kind": "event",
-  "revision": 5,
-  "updatedAt": "2026-11-30T15:02:45.053Z",
+  "revision": 6,
+  "updatedAt": "2026-12-28T13:00:12.504Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -290,7 +290,7 @@
     "links": [
       {
         "label": "【房东的猫】2018巡演南京场0502全纪录",
-        "url": "https://www.bilibili.com/video/BV1DW41137Bw?spm_id_from=333.788.videopod.episodes&vd_source=1bf4ec9100ad145d8bda4444308e0281&p=5",
+        "url": "https://www.bilibili.com/video/BV1DW41137Bw?p=5",
         "kind": "other"
       },
       {

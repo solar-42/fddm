@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "1b952afc-6849-5d90-b9b5-f2248750eccc",
   "kind": "event",
-  "revision": 5,
-  "updatedAt": "2026-11-30T15:02:45.053Z",
+  "revision": 6,
+  "updatedAt": "2026-12-28T13:00:12.504Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -192,7 +192,7 @@
     "links": [
       {
         "label": "【现场】佛山草莓音乐节阵容很好，但两个舞台跑来跑去太累了！ 林宥嘉|朴树|蔡健雅|旅行团|房东的猫|后海大鲨鱼|DOUDOU|Tizzy Bac",
-        "url": "https://www.bilibili.com/video/BV162421N7bh?p=2&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "url": "https://www.bilibili.com/video/BV162421N7bh?p=2",
         "kind": "other"
       },
       {

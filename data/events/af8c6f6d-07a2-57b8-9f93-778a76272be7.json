@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "af8c6f6d-07a2-57b8-9f93-778a76272be7",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-12-28T13:00:12.504Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -170,7 +170,7 @@
     "links": [
       {
         "label": "来源链接",
-        "url": "https://www.douyin.com/user/MS4wLjABAAAARJlYMBce6UPzBU_MWebuEyJ984otFIHufPLwMj_wQnA?from_tab_name=main&modal_id=6878871098105072896&vid=6878476906912566543",
+        "url": "https://www.douyin.com/user/MS4wLjABAAAARJlYMBce6UPzBU_MWebuEyJ984otFIHufPLwMj_wQnA?modal_id=6878871098105072896&vid=6878476906912566543",
         "kind": "other"
       }
     ]

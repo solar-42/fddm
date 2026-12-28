@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
+import {checkPublicLinks} from './public-links.mjs';
 import {parseJson} from './json.mjs';
 import {readFileSync,writeFileSync,mkdirSync,existsSync,renameSync,rmSync,copyFileSync} from 'node:fs';
 import {resolve,dirname,join} from 'node:path';
@@ -68,6 +69,7 @@ export function verifyRelease(manifestPath,{previous=[],channel,requireBases=tru
 }
 export function buildRelease({records,out,version,publishedAt,sourceCommit,previous=[],summary='公共资料更新',mediaRoot,packageFile,omitLargeDeltas=false,repackageFrom}) {
   validateRecords(records);
+  checkPublicLinks(records);
   if(!records.length)throw new Error('No reviewed records; an empty public release is not created');
   if(!Number.isSafeInteger(version) || version<1)throw new Error('Invalid release version');
   if(repackageFrom!==undefined && (!Number.isSafeInteger(repackageFrom) || repackageFrom<1))throw new Error('Invalid repackage source version');

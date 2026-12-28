@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "de1d76f0-0ffd-51c5-9fd1-fde6c13c4f85",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-12-28T13:00:12.504Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -74,7 +74,7 @@
     "links": [
       {
         "label": "来源链接",
-        "url": "https://weibo.com/tv/show/1034:5185469852352558?from=old_pc_videoshow",
+        "url": "https://weibo.com/tv/show/1034:5185469852352558",
         "kind": "other"
       }
     ]

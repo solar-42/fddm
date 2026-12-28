@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "0fc099d6-a0b1-5ae5-a779-10c51c58ed9f",
   "kind": "event",
-  "revision": 4,
-  "updatedAt": "2026-11-30T15:02:45.053Z",
+  "revision": 5,
+  "updatedAt": "2026-12-28T13:00:12.504Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -144,7 +144,7 @@
     "links": [
       {
         "label": "2019张北草原音乐节28号二手玫瑰和房东的猫，还有一点九宝乐队的（九宝的时候挤到人群嗨，录得少。）",
-        "url": "https://www.bilibili.com/video/av61542413?vd_source=1bf4ec9100ad145d8bda4444308e0281&spm_id_from=333.788.videopod.episodes&p=5",
+        "url": "https://www.bilibili.com/video/av61542413?p=5",
         "kind": "other"
       }
     ]

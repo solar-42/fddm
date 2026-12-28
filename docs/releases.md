@@ -46,6 +46,10 @@ publicPackage 必须具有：
 
 当前包内容无需添加 releaseVersion：外部发布清单绑定包，避免相互嵌套摘要。单个包仍可离线校验内部完整性，但离线校验本身不证明发布者身份。
 
+## 来源链接检查
+
+默认 `npm run validate` 检查当前公共记录和 `imports/tencent-map.json` 的已知分享参数。采纳审核结果时也检查候选数据与映射。构建新版本时如仍有命中，构建会停止并提示记录 ID，不打印链接值。请按[导入规则](tencent-import.md)检查实际内容定位并修订记录，不直接修改已发布快照。此项策略不改变协议，旧快照、增量基线和既有 `.nexttime` 文件仍按原协议读取。
+
 ## 全量、增量与摘要
 
 原始记录为 `data/<kind目录>/<uuid>.json`。snapshot/delta 使用 RFC 8785 JCS，一行完整记录、按 ID 排序、LF 结尾，再 gzip；不是字段 JSON Patch。

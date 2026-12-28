@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "3527bee4-9547-546a-bd17-eb9c977235be",
   "kind": "event",
-  "revision": 5,
-  "updatedAt": "2026-11-30T15:02:45.053Z",
+  "revision": 6,
+  "updatedAt": "2026-12-28T13:13:36.253Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -63,11 +63,6 @@
       }
     ],
     "links": [
-      {
-        "label": "来源链接",
-        "url": "https://v.youku.com/v_show/id_XMzAwMjc3MTIwOA==.html?playMode=pugv&frommaciku=1",
-        "kind": "other"
-      },
       {
         "label": "房东的猫 毕业晚会翻唱 《借我》 开口跪的小黑和长发佩岭了解一下",
         "url": "https://www.bilibili.com/video/BV1MW411A7AX/",

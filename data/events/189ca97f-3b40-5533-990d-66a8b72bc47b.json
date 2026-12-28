@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "189ca97f-3b40-5533-990d-66a8b72bc47b",
   "kind": "event",
-  "revision": 2,
-  "updatedAt": "2026-11-30T14:18:01.022Z",
+  "revision": 3,
+  "updatedAt": "2026-12-28T13:00:12.504Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -49,7 +49,7 @@
     "links": [
       {
         "label": "来源链接",
-        "url": "https://m.weibo.cn/u/1768715744?from=10DA195060&wm=9006_2001&sourceType=weixin&s_channel=4&s_trans=2303976047_",
+        "url": "https://m.weibo.cn/u/1768715744",
         "kind": "other"
       }
     ]

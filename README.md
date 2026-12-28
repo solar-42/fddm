@@ -8,6 +8,8 @@
 
 - 腾讯文档《[房东的猫演出现场记录等资料全集](https://docs.qq.com/sheet/DQ3JmbHROUWVvSUVo)》（主要维护者：蛋黄猫、Ray）
 
+感谢共同整理、核对并公开分享演出资料的歌迷。这里既有本项目维护者的贡献，也有其他歌迷的整理成果。原表及所链接的第三方作品不因收录或致谢而改用本仓库的许可。使用前请参阅[来源与许可](DATA_POLICY.md#来源与许可)。
+
 ## 下载公共资料
 
 - [最新正式版本和发布说明](https://github.com/solar-42/fddm/releases/latest)
