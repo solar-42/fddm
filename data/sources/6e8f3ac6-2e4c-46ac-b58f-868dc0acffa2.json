@@ -1,0 +1,17 @@
+{
+ "schemaVersion": 1,
+ "id": "6e8f3ac6-2e4c-46ac-b58f-868dc0acffa2",
+ "kind": "source",
+ "revision": 1,
+ "updatedAt": "2026-12-31T17:37:00.000Z",
+ "sources": [],
+ "data": {
+  "title": "维护者B站现场视频：2026昆明恐龙嗨跨年音乐节9首",
+  "sourceType": "official",
+  "url": "https://space.bilibili.com/3493139880872318",
+  "retrievedAt": "2026-12-31T17:37:00.000Z",
+  "contentAsOf": "2027-01-01",
+  "licenseNotice": "维护者本人拍摄发布的现场视频。",
+  "artifactSha256": null
+ }
+}

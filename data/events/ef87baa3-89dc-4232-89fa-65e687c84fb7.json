@@ -1,46 +1,253 @@
 {
-  "schemaVersion": 1,
-  "id": "ef87baa3-89dc-4232-89fa-65e687c84fb7",
-  "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-12-22T04:18:32.000Z",
-  "sources": [
-    {
-      "sourceId": "59787918-d56c-4325-9f14-a71f9e1069f0",
-      "locator": "官方全阵容官宣：2026-12-31 DAY1 含房东的猫，地点为昆明市官渡区会展北路滇池国际会展中心一号地块；出场时间 20:45–21:25 见维护者提供的演出时间表海报",
-      "fields": [
-        "/data/title",
-        "/data/time/date",
-        "/data/location/city",
-        "/data/location/venue"
-      ]
-    }
-  ],
-  "data": {
-    "title": "2026昆明恐龙嗨跨年音乐节",
-    "artistIds": [
-      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
-    ],
-    "performanceType": "festival",
-    "originalType": "音乐节",
-    "status": "scheduled",
-    "time": {
-      "date": "2026-12-31",
-      "startsAt": null,
-      "timeZone": null
-    },
-    "location": {
-      "mode": "physical",
-      "countryCode": null,
-      "region": "云南",
-      "city": "昆明",
-      "venue": "滇池国际会展中心一号地块",
-      "address": null,
-      "coordinates": null,
-      "mapUrl": null
-    },
-    "setlistStatus": "unknown",
-    "setlist": [],
-    "links": []
+ "schemaVersion": 1,
+ "id": "ef87baa3-89dc-4232-89fa-65e687c84fb7",
+ "kind": "event",
+ "revision": 3,
+ "updatedAt": "2026-12-31T17:37:00.000Z",
+ "sources": [
+  {
+   "sourceId": "59787918-d56c-4325-9f14-a71f9e1069f0",
+   "locator": "官方全阵容官宣：2026-12-31 DAY1 含房东的猫，地点为昆明市官渡区会展北路滇池国际会展中心一号地块；出场时间 20:45–21:25 见维护者提供的演出时间表海报",
+   "fields": [
+    "/data/title",
+    "/data/time/date",
+    "/data/location/city",
+    "/data/location/venue"
+   ]
+  },
+  {
+   "sourceId": "c16ff553-1baa-4b18-ab5e-c7673042bd63",
+   "locator": "维护者现场记录：2026-12-31 昆明恐龙嗨跨年音乐节房东的猫演出歌单，共9首",
+   "fields": [
+    "/data/setlist",
+    "/data/setlistStatus",
+    "/data/status"
+   ]
+  },
+  {
+   "sourceId": "6e8f3ac6-2e4c-46ac-b58f-868dc0acffa2",
+   "locator": "维护者B站账号 Solar42 发布的本场9首现场视频",
+   "fields": [
+    "/data/links"
+   ]
   }
+ ],
+ "data": {
+  "title": "2026昆明恐龙嗨跨年音乐节",
+  "artistIds": [
+   "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+  ],
+  "performanceType": "festival",
+  "originalType": "音乐节",
+  "status": "completed",
+  "time": {
+   "date": "2026-12-31",
+   "startsAt": null,
+   "timeZone": null
+  },
+  "location": {
+   "mode": "physical",
+   "countryCode": null,
+   "region": "云南",
+   "city": "昆明",
+   "venue": "滇池国际会展中心一号地块",
+   "address": null,
+   "coordinates": null,
+   "mapUrl": null
+  },
+  "setlistStatus": "partial",
+  "setlist": [
+   {
+    "id": "13004024-17e9-48d5-8f07-78ccf6ec5b09",
+    "position": 1,
+    "section": "main",
+    "performerIds": [
+     "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "parts": [
+     {
+      "songId": null,
+      "title": "美好事物",
+      "recordingId": null
+     }
+    ],
+    "note": null
+   },
+   {
+    "id": "b979392a-001a-4ab2-acde-609ec2b7aac3",
+    "position": 2,
+    "section": "main",
+    "performerIds": [
+     "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "parts": [
+     {
+      "songId": null,
+      "title": "请对我讲",
+      "recordingId": null
+     }
+    ],
+    "note": null
+   },
+   {
+    "id": "3cf1a964-35a4-44b0-94bd-4cff74b25b02",
+    "position": 3,
+    "section": "main",
+    "performerIds": [
+     "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "parts": [
+     {
+      "songId": null,
+      "title": "Emily，生命是件神奇的事",
+      "recordingId": null
+     }
+    ],
+    "note": null
+   },
+   {
+    "id": "0a5c3fe0-700d-4059-8b5a-6c210c29cc70",
+    "position": 4,
+    "section": "main",
+    "performerIds": [
+     "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "parts": [
+     {
+      "songId": null,
+      "title": "给遥远的你",
+      "recordingId": null
+     }
+    ],
+    "note": null
+   },
+   {
+    "id": "a1b8427f-a12c-488d-ab45-9c0e23014cb4",
+    "position": 5,
+    "section": "main",
+    "performerIds": [
+     "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "parts": [
+     {
+      "songId": null,
+      "title": "短叹",
+      "recordingId": null
+     }
+    ],
+    "note": null
+   },
+   {
+    "id": "62fafcbd-3272-44f1-b1bc-96c4068f8565",
+    "position": 6,
+    "section": "main",
+    "performerIds": [
+     "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "parts": [
+     {
+      "songId": null,
+      "title": "时间简史",
+      "recordingId": null
+     }
+    ],
+    "note": null
+   },
+   {
+    "id": "91947ad0-ee96-4b04-b23e-2445ee368a83",
+    "position": 7,
+    "section": "main",
+    "performerIds": [
+     "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "parts": [
+     {
+      "songId": null,
+      "title": "你是我为数不多的骄傲",
+      "recordingId": null
+     }
+    ],
+    "note": null
+   },
+   {
+    "id": "939525a6-64bb-4bcf-813f-112241e62098",
+    "position": 8,
+    "section": "main",
+    "performerIds": [
+     "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "parts": [
+     {
+      "songId": null,
+      "title": "今夜的江滩公园没有烟花跨年",
+      "recordingId": null
+     }
+    ],
+    "note": null
+   },
+   {
+    "id": "dce4ca28-011e-4f1a-b64c-0409cd2def7c",
+    "position": 9,
+    "section": "main",
+    "performerIds": [
+     "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "parts": [
+     {
+      "songId": null,
+      "title": "云烟成雨",
+      "recordingId": null
+     }
+    ],
+    "note": null
+   }
+  ],
+  "links": [
+   {
+    "label": "【房东的猫】美好事物-2026昆明恐龙嗨跨年音乐节",
+    "url": "https://www.bilibili.com/video/BV1Di2bzPETU/",
+    "kind": "other"
+   },
+   {
+    "label": "【房东的猫】请对我讲-2026昆明恐龙嗨跨年音乐节",
+    "url": "https://www.bilibili.com/video/BV1t62bzhEKq/",
+    "kind": "other"
+   },
+   {
+    "label": "【房东的猫】Emily，生命是件神奇的事-2026昆明恐龙嗨跨年音乐节",
+    "url": "https://www.bilibili.com/video/BV1n92bzQEMZ/",
+    "kind": "other"
+   },
+   {
+    "label": "【房东的猫】给遥远的你-2026昆明恐龙嗨跨年音乐节",
+    "url": "https://www.bilibili.com/video/BV1Jd2bznEmH/",
+    "kind": "other"
+   },
+   {
+    "label": "【房东的猫】短叹-2026昆明恐龙嗨跨年音乐节",
+    "url": "https://www.bilibili.com/video/BV1Eo2bzSEia/",
+    "kind": "other"
+   },
+   {
+    "label": "【房东的猫】时间简史-2026昆明恐龙嗨跨年音乐节",
+    "url": "https://www.bilibili.com/video/BV1pS2bzsEJT/",
+    "kind": "other"
+   },
+   {
+    "label": "【房东的猫】你是我为数不多的骄傲-2026昆明恐龙嗨跨年音乐节",
+    "url": "https://www.bilibili.com/video/BV1pS2bzsEX8/",
+    "kind": "other"
+   },
+   {
+    "label": "【房东的猫】今夜的江滩公园没有烟花跨年-2026昆明恐龙嗨跨年音乐节",
+    "url": "https://www.bilibili.com/video/BV1pm2bzdEdJ/",
+    "kind": "other"
+   },
+   {
+    "label": "【房东的猫】云烟成雨-2026昆明恐龙嗨跨年音乐节",
+    "url": "https://www.bilibili.com/video/BV1rX2bzpE7F/",
+    "kind": "other"
+   }
+  ]
+ }
 }
